@@ -20,20 +20,23 @@ It aims to make everyday interactions more accessible through voice-based contro
 
 ## Application Screenshots
 
-### Find Object
-![Find Object](Screenshots/find-object.png)
-
 ### Home Page
-![Home Page](Screenshots/home.png)
+![Home Page](Screenshots/Home.png)
 
 ### Smart Reader
-![Smart Reader](Screenshots/smart-reader.png)
+![Smart Reader](Screenshots/SmartReader.png)
 
 ### Explore
-![Explore](Screenshots/explore.png)
+![Explore](Screenshots/Explore.png)
+
+### Find Object
+![Find Object](Screenshots/FindObject.png)
+
+### History
+![History](Screenshots/History.png)
 
 ### Emergency Assistance
-![Emergency](Screenshots/emergency.png)
+![Emergency Assistance](Screenshots/Emergency%20SOS.png)
 
 ## Technology Stack
 
