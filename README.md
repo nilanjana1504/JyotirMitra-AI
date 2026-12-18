@@ -16,6 +16,24 @@ It aims to make everyday interactions more accessible through voice-based contro
 - **AI Voice Assistant:** Supports natural-language interaction, intent recognition and intelligent tool selection.
 - **Emergency Assistance:** Provides an emergency interface with location retrieval and trusted-contact management.
 - **Activity History:** Maintains a record of supported application activities.
+---
+
+## Application Screenshots
+
+### Find Object
+![Find Object](Screenshots/find-object.png)
+
+### Home Page
+![Home Page](Screenshots/home.png)
+
+### Smart Reader
+![Smart Reader](Screenshots/smart-reader.png)
+
+### Explore
+![Explore](Screenshots/explore.png)
+
+### Emergency Assistance
+![Emergency](Screenshots/emergency.png)
 
 ## Technology Stack
 
