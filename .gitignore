@@ -1,0 +1,63 @@
+
+.env
+.env.*
+!.env.example
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+node_modules/
+dist/
+build/
+
+*.log
+logs/
+
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backend-specific exclusions
+backend/__pycache__/
+backend/uploads/
+backend/*.db
+backend/*.sqlite
+backend/*backup*.py
+
+# YOLO model weights
+backend/*.pt
+
+# AI service generated files
+ai_service/__pycache__/
+ai_service/detected_output.jpg
+
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Additional protection
+*.env
+*.pem
+*.key
+*.secret
+
+# Local databases and backups
+*.sqlite3
+*.bak
+*.old
+
+# Generated test images
+ai_service/test.jpg
