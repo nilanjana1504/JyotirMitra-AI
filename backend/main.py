@@ -32,7 +32,7 @@ from ai_service.detect import detect_objects
 
 # ---------------- FASTAPI APP ----------------
 
-app = FastAPI(title="Vision-Mate AI Backend")
+app = FastAPI(title="Prabha AI Backend")
 
 app.add_middleware(
     CORSMiddleware,
@@ -73,7 +73,7 @@ def get_whisper_model():
 def home():
     return {
         "success": True,
-        "message": "Vision-Mate AI Backend is running."
+        "message": "Prabha AI Backend is running."
     }
 
 
@@ -350,7 +350,7 @@ async def chat_with_ollama(request: ChatRequest):
             role_name = (
                 "User"
                 if message.role == "user"
-                else "Vision-Mate"
+                else "Prabha"
             )
 
             history_lines.append(
@@ -504,7 +504,7 @@ async def run_agent(request: AgentRequest):
             role_name = (
                 "User"
                 if message.role == "user"
-                else "Vision-Mate"
+                else "Prabha"
             )
 
             history_lines.append(

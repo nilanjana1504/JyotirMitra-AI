@@ -19,7 +19,7 @@ AVAILABLE_INTENTS = {
 
 def classify_intent(user_message):
     """
-    Identify what the user wants Vision-Mate to do.
+    Identify what the user wants Prabha to do.
 
     This function only selects an intent.
     It does not execute the selected tool.

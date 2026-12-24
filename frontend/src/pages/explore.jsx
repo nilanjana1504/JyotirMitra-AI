@@ -737,7 +737,7 @@ export default function Explore() {
             <div className="shrink-0 border-b border-[#EEE7F1] bg-gradient-to-b from-[#F1ECF5] to-white px-5 pb-4 pt-4">
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#187F78]">Voice-first assistance</p>
+                  <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#187F78]">PRABHA · YOUR VOICE-FIRST ASSISTANT</p>
                   <h2 id="assistant-heading" className="mt-0.5 text-lg font-bold">Ask about your surroundings</h2>
                 </div>
                 {speaking && (

@@ -15,7 +15,9 @@ function Home() {
     typeof window !== "undefined" ? window.SpeechRecognition || window.webkitSpeechRecognition : null;
   const API_URL = "http://127.0.0.1:8000";
   const [listening, setListening] = useState(false);
-  const [voiceStatus, setVoiceStatus] = useState("Your voice companion is ready.");
+  const [voiceStatus, setVoiceStatus] = useState(
+    "Hello! I'm Prabha, your AI assistant. How can I help you today?"
+  );
   const [voiceSupported, setVoiceSupported] = useState(true);
 
   const features = [
@@ -80,6 +82,14 @@ function Home() {
       command: "Say: Open history",
     },
   ];
+
+  const welcomeMessage =
+    "Hello! I'm Prabha, your AI assistant. Welcome to JyotirMitra. " +
+    "I can help you read printed and handwritten text using Smart Reader, " +
+    "explore your surroundings, identify objects, answer your questions, " +
+    "provide emergency assistance, and review your activity history. " +
+    "You can speak to me or select any feature on the screen. " +
+    "What would you like me to help you with today?";
 
   const highlights = [
     { icon: "👁️", title: "AI-powered vision", text: "Computer vision helps interpret visual information." },
@@ -617,10 +627,10 @@ function Home() {
           <button
             type="button"
             className="jm-click-btn"
-            onClick={() => speak("Welcome to JyotirMitra AI. The microphone is at the right side of the page. Tap it and speak a command, or choose a feature from the page.")}
+            onClick={() => speak(welcomeMessage)}
           >
             <span className="jm-click-spark" aria-hidden="true">✦</span>
-            <span className="jm-click-label">Click me</span>
+            <span className="jm-click-label">Meet Prabha</span>
             <span className="jm-click-wave" aria-hidden="true"><i/><i/><i/><i/></span>
           </button>
         </header>

@@ -1128,7 +1128,7 @@ function Reader() {
       <header className="sr-topbar">
         <span className="sr-brand-mark" aria-hidden="true">✦</span>
         <div>
-          <p>Just speak, <span>JyotirMitra listens, reads, and guides your path.</span></p>
+          <p>Just speak, <span>Prabha listens, reads, and guides your path.</span></p>
           <small>SMART READING · ACCESSIBILITY</small>
         </div>
         <div className="sr-opening-wave" aria-hidden="true"><i/><i/><i/><i/><i/><i/><i/></div>
@@ -1231,7 +1231,7 @@ function Reader() {
           <div className="sr-card-head">
             <div className="sr-icon-tile">🔊</div>
             <div>
-              <h3 id="sr-desk-heading">Your listening desk</h3>
+              <h3 id="sr-desk-heading">Prabha – Your Voice Assistant</h3>
               <p>Review, edit and listen to the text</p>
             </div>
           </div>
